@@ -1,4 +1,4 @@
 - [x] Projeto FlowAI Sports criado com Next.js 14, TailwindCSS, Supabase, APIs externas, cron automático, análise IA, estrutura e arquivos conforme especificação detalhada do usuário.
 - [x] Dependências instaladas e estrutura de pastas pronta.
-- [x] Rotas de API, páginas, lib, schema do banco, exemplos de variáveis de ambiente e vercel.json criados.
-- [x] Pronto para deploy na Vercel e uso imediato.
+- [x] Rotas de API, páginas, lib, schema do banco, exemplos de variáveis de ambiente e netlify.toml criados.
+- [x] Pronto para deploy na Netlify e uso imediato.
